@@ -4,7 +4,7 @@
 
 ## Запуск
 
-Готовый [answer.csv](answer.csv) содержит 3 349 ответов для тестового набора. Чтобы воспроизвести его, запустите команды ниже.
+Готовый [answer.csv](answer.csv) содержит 3 349 ответов для тестового набора. Весь код для воспроизведения находится в [solution.ipynb](solution.ipynb).
 
 Нужен Python 3.14. Проверено на Python 3.14.7 под Windows. Предсказание выполняется на CPU с весами из [weights/](weights/).
 
@@ -17,17 +17,11 @@ python -m venv .venv
 Для активации используйте `.\.venv\Scripts\Activate.ps1` в PowerShell или `source .venv/bin/activate` в bash/zsh.
 
 ```bash
-python -m pip install -r requirements.txt
-python src/predict.py --input "../data/test.csv" --output answer.generated.csv
+python -m pip install -r requirements.txt jupyterlab
+jupyter lab solution.ipynb
 ```
 
-Замените `../data/test.csv` на путь к исходному файлу задания. Входной CSV должен содержать `chat_id`, `vertical` и `payload`. Для предоставленного тестового набора команда запишет 3 349 ответов под заголовком `chat_id,target_price`. Идентификаторы сохраняются как строки. Если выходной файл уже существует, укажите другое имя.
-
-Для проверки на размеченных данных используйте исходный `val.csv`. При наличии колонки `target` скрипт печатает F1 каждой вертикали и макро-F1.
-
-```bash
-python src/predict.py --input "../data/val.csv" --output check_val.csv
-```
+В первой ячейке укажите путь к исходному `test.csv` в `TEST_CSV` и выполните все ячейки. Ноутбук сохранит `answer.generated.csv` со столбцами `chat_id,target_price`. Чтобы посчитать F1 каждой вертикали и макро-F1, укажите путь к исходному `val.csv` в `VAL_CSV`.
 
 Исходные CSV с переписками хранятся вне репозитория.
 
