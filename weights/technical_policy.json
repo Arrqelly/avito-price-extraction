@@ -1,0 +1,20 @@
+{
+  "Goods": [
+    "short_date",
+    "technical"
+  ],
+  "Transport": [
+    "technical"
+  ],
+  "Realty": [
+    "quantity",
+    "short_date",
+    "technical"
+  ],
+  "Services": [
+    "quantity",
+    "short_date",
+    "specification",
+    "technical"
+  ]
+}

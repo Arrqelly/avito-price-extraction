@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+*.csv
+!/answer.csv
+*.csv.gz
+*.zip
+*.7z
+*.tar
+*.tar.gz

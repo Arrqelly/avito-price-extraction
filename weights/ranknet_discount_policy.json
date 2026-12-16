@@ -1,0 +1,14 @@
+{
+  "weights": {
+    "explicit_discount": 0.6778198487116219,
+    "ambiguous_discount": 0.7420310730838068,
+    "confirmed_price": 1.7898378839458304
+  },
+  "train_pairs": 4,
+  "synthetic_pairs": 520,
+  "role_occurrences": {
+    "explicit_discount": 14,
+    "ambiguous_discount": 39,
+    "confirmed_price": 0
+  }
+}

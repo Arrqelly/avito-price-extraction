@@ -1,0 +1,29 @@
+{
+  "worst_fold": [
+    {
+      "Goods": 0.5,
+      "Transport": 0.5,
+      "Realty": 0.5,
+      "Services": 0.5
+    },
+    false
+  ],
+  "notation": [
+    {
+      "Goods": 0.05,
+      "Transport": 0.05,
+      "Realty": 0.05,
+      "Services": 0.05
+    },
+    true
+  ],
+  "per_vertical": [
+    {
+      "Goods": 0.15,
+      "Transport": 0.125,
+      "Realty": 0.05,
+      "Services": 1.01
+    },
+    true
+  ]
+}

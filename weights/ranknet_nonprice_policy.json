@@ -1,0 +1,14 @@
+{
+  "enabled": [
+    "technical"
+  ],
+  "train_counts": {
+    "completed_sale": {
+      "wrong_price": 1
+    },
+    "technical": {
+      "false_price": 119,
+      "wrong_price": 1
+    }
+  }
+}
